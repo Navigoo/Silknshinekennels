@@ -409,22 +409,25 @@
       <div class="form-box">
         <h2>Intresseanmälan</h2>
         <p class="form-intro">Berätta gärna lite om dig själv och vilket hem du kan erbjuda en valp från oss.</p>
-        <form id="interest-form" novalidate>
+        <form id="interest-form" action="https://formsubmit.co/Maria_lindell83@hotmail.com" method="POST" accept-charset="UTF-8" novalidate>
+          <input type="hidden" name="_subject" value="Ny intresseanmälan – Kennel Silk N’ Shine">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" id="next-url" value="">
           <div class="form-errors" id="form-errors" tabindex="-1" role="alert" hidden></div>
           <p class="req-note">Fält märkta med * måste fyllas i.</p>
           <div class="form-grid">
-            <div class="field"><label for="name">Namn<span class="req" aria-hidden="true"> *</span></label><input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="name-err"><p class="field-error" id="name-err" hidden></p></div>
-            <div class="field"><label for="city">Bostadsort<span class="req" aria-hidden="true"> *</span></label><input id="city" name="city" type="text" autocomplete="address-level2" required minlength="2" maxlength="60" aria-describedby="city-err"><p class="field-error" id="city-err" hidden></p></div>
+            <div class="field"><label for="name">Namn<span class="req" aria-hidden="true"> *</span></label><input id="name" name="Namn" type="text" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="name-err"><p class="field-error" id="name-err" hidden></p></div>
+            <div class="field"><label for="city">Bostadsort<span class="req" aria-hidden="true"> *</span></label><input id="city" name="Bostadsort" type="text" autocomplete="address-level2" required minlength="2" maxlength="60" aria-describedby="city-err"><p class="field-error" id="city-err" hidden></p></div>
             <div class="field"><label for="email">E-post<span class="req" aria-hidden="true"> *</span></label><input id="email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="254" spellcheck="false" aria-describedby="email-err"><p class="field-error" id="email-err" hidden></p></div>
-            <div class="field"><label for="phone">Telefon <span class="opt">(valfritt)</span></label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" aria-describedby="phone-hint phone-err"><p class="hint" id="phone-hint">Till exempel 070-123 45 67</p><p class="field-error" id="phone-err" hidden></p></div>
-            <div class="field full"><label for="litter">Önskemål om kull<span class="req" aria-hidden="true"> *</span></label><select id="litter" name="litter" required aria-describedby="litter-err"><option value="">Välj planerad kull</option><option value="grace-luigie">Grace × Luigie</option><option value="lilly-hane">Lilly × Hane</option><option value="bada">Öppen för båda kullarna</option></select><p class="field-error" id="litter-err" hidden></p></div>
-            <div class="field full"><label for="wish">Önskemål om kön och färg <span class="opt">(valfritt)</span></label><input id="wish" name="wish" type="text" maxlength="200" aria-describedby="wish-err"><p class="field-error" id="wish-err" hidden></p></div>
-            <div class="field full"><label for="about">Berätta om dig, din familj, hundvana och vardag<span class="req" aria-hidden="true"> *</span></label><textarea id="about" name="about" required minlength="20" maxlength="2000" aria-describedby="about-count about-err"></textarea><p class="hint" id="about-count">0 av högst 2000 tecken (minst 20)</p><p class="field-error" id="about-err" hidden></p></div>
+            <div class="field"><label for="phone">Telefon <span class="opt">(valfritt)</span></label><input id="phone" name="Telefon" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" aria-describedby="phone-hint phone-err"><p class="hint" id="phone-hint">Till exempel 070-123 45 67</p><p class="field-error" id="phone-err" hidden></p></div>
+            <div class="field full"><label for="litter">Önskemål om kull<span class="req" aria-hidden="true"> *</span></label><select id="litter" name="Kull" required aria-describedby="litter-err"><option value="">Välj planerad kull</option><option value="Grace × Luigie">Grace × Luigie</option><option value="Lilly × Hane">Lilly × Hane</option><option value="Öppen för båda kullarna">Öppen för båda kullarna</option></select><p class="field-error" id="litter-err" hidden></p></div>
+            <div class="field full"><label for="wish">Önskemål om kön och färg <span class="opt">(valfritt)</span></label><input id="wish" name="Önskemål om kön och färg" type="text" maxlength="200" aria-describedby="wish-err"><p class="field-error" id="wish-err" hidden></p></div>
+            <div class="field full"><label for="about">Berätta om dig, din familj, hundvana och vardag<span class="req" aria-hidden="true"> *</span></label><textarea id="about" name="Om familjen" required minlength="20" maxlength="2000" aria-describedby="about-count about-err"></textarea><p class="hint" id="about-count">0 av högst 2000 tecken (minst 20)</p><p class="field-error" id="about-err" hidden></p></div>
             <div class="hp" aria-hidden="true"><label for="website">Lämna detta fält tomt</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
           </div>
-          <p class="privacy-note">En intresseanmälan är inte bindande. Vi förbehåller oss rätten att välja rätt hem till varje valp. Integritetsinformation och villkor för hantering av personuppgifter ska fastställas innan formuläret tas i bruk.</p>
+          <p class="privacy-note">En intresseanmälan är inte bindande. Vi förbehåller oss rätten att välja rätt hem till varje valp. Uppgifterna skickas till oss via e-posttjänsten FormSubmit och används bara för att hantera din intresseanmälan.</p>
           <button class="button" type="submit" id="submit-btn">SKICKA INTRESSEANMÄLAN</button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite">Formuläret är en prototyp och skickar ännu inte uppgifter.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
@@ -508,7 +511,7 @@
       city:   { label:'Bostadsort', type:'text', required:true, min:2, max:60, pattern:NAME_RE, patternMsg:'Använd bara bokstäver, mellanslag eller bindestreck.' },
       email:  { label:'E-post', type:'email', required:true, max:254, pattern:/^[^\s@]+@[^\s@.]+(\.[^\s@.]+)*\.[a-z]{2,}$/i, patternMsg:'Ange en giltig e-postadress, till exempel namn@exempel.se.' },
       phone:  { label:'Telefon', type:'phone', required:false, max:20, pattern:/^(\+46|0)\d{6,12}$/, patternMsg:'Ange ett svenskt telefonnummer, till exempel 070-123 45 67.' },
-      litter: { label:'Önskemål om kull', type:'enum', required:true, oneOf:['grace-luigie','lilly-hane','bada'], patternMsg:'Välj en kull i listan.' },
+      litter: { label:'Önskemål om kull', type:'enum', required:true, oneOf:['Grace × Luigie','Lilly × Hane','Öppen för båda kullarna'], patternMsg:'Välj en kull i listan.' },
       wish:   { label:'Önskemål om kön och färg', type:'text', required:false, max:200 },
       about:  { label:'Berätta om dig', type:'multiline', required:true, min:20, max:2000 }
     });
@@ -557,13 +560,8 @@
     const about = form.elements.about, counter = document.querySelector('#about-count');
     about.addEventListener('input', () => { counter.textContent = `${[...about.value].length} av högst 2000 tecken (minst 20)`; });
 
-    // Bygger ett typat, fryst objekt av formuläret. Bara fält i SCHEMA tas med.
-    const toPayload = () => Object.freeze(Object.fromEntries(
-      Object.entries(SCHEMA).map(([key, r]) => [key, clean(form.elements[key].value, r.type) || null])
-    ));
-
     let sending = false;
-    form.addEventListener('submit', async e => {
+    form.addEventListener('submit', e => {
       e.preventDefault();
       if (sending) return;
       const errors = Object.keys(SCHEMA).map(key => [key, check(key, form.elements[key].value)]);
@@ -588,24 +586,22 @@
         statusEl.textContent = 'Något gick fel. Försök igen om en liten stund.';
         return;
       }
-      const payload = toPayload();
-      sending = true; submitBtn.disabled = true; statusEl.textContent = 'Kontrollerar…';
-      try {
-        await sendInterest(payload);
-        statusEl.textContent = 'Alla uppgifter är korrekt ifyllda. Formuläret är ännu inte kopplat till en mottagare, så inget har skickats.';
-      } catch (err) {
-        statusEl.textContent = 'Det gick inte att skicka anmälan. Dina uppgifter finns kvar – försök igen.';
-      } finally {
-        sending = false; submitBtn.disabled = false;
-      }
+      // Skriv tillbaka de rensade värdena och skicka formuläret till FormSubmit (e-post till kenneln).
+      Object.entries(SCHEMA).forEach(([key, r]) => { form.elements[key].value = clean(form.elements[key].value, r.type); });
+      form.elements.website.disabled = true;
+      document.querySelector('#next-url').value = location.origin + location.pathname + '?skickad=1#intresseanmalan';
+      sending = true; submitBtn.disabled = true; statusEl.textContent = 'Skickar…';
+      form.submit();
     });
 
-    // Skarp version: skicka JSON över HTTPS till serverns endpoint, som validerar med samma SCHEMA,
-    // och visa tackmeddelandet först när servern svarar OK.
-    async function sendInterest(payload) {
-      // const res = await fetch('/api/intresseanmalan', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(payload) });
-      // if (!res.ok) throw new Error('HTTP ' + res.status);
-      return payload;
+    // Tackmeddelande efter att FormSubmit skickat tillbaka besökaren.
+    if (new URLSearchParams(location.search).get('skickad') === '1') {
+      const box = document.createElement('div');
+      box.className = 'form-errors'; box.setAttribute('role', 'status'); box.tabIndex = -1;
+      box.innerHTML = '<h3>Tack för ditt intresse!</h3><p>Vad roligt att du är intresserad av en valp från oss på Silk N’ Shine. Vi har tagit emot din intresseanmälan och återkommer så snart vi har möjlighet.</p><p><em>Varma hälsningar från oss på Silk N’ Shine</em></p>';
+      form.replaceWith(box);
+      box.focus();
+      history.replaceState(null, '', location.pathname + '#intresseanmalan');
     }
   </script>
 </body>

@@ -114,7 +114,7 @@
     .contact-photo { min-height:370px; }
     .contact-details p { margin:0 0 10px; }
     .contact-details a { text-decoration-thickness:1px; text-underline-offset:4px; }
-    .socials { display:flex; gap:20px; margin-top:20px; font-weight:700; }
+    .socials { display:flex; gap:10px; margin-top:16px; }
     .form-section { background:var(--sage); padding:55px 22px 65px; }
     .form-box { max-width:720px; margin:0 auto; }
     .form-box h2 { text-align:center; font: bold 30px var(--serif); margin:0 0 8px; }
@@ -133,7 +133,14 @@
     footer .brand-sub { font-size:16px; }
     footer .brand-rule { border-color:var(--ivory); }
     footer p { margin:18px 0 6px; font-size:15px; }
-    .footer-social { display:flex; justify-content:center; gap:22px; margin:14px 0 18px; }
+    .footer-social { display:flex; justify-content:center; gap:10px; margin:14px 0 18px; }
+    .soc-icon { width:44px; height:44px; display:inline-grid; place-items:center; border-radius:50%; transition:background .2s; }
+    .soc-icon svg { width:26px; height:26px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linejoin:round; }
+    .soc-icon .dot { fill:currentColor; stroke:none; }
+    .socials .soc-icon { color:var(--forest); }
+    .footer-social .soc-icon { color:var(--ivory); }
+    .socials .soc-icon:hover { background:rgba(65,72,62,.12); }
+    .footer-social .soc-icon:hover { background:rgba(245,241,232,.14); }
     .footer-line { max-width:500px; border-top:1px solid var(--sage); margin:20px auto; }
     .copyright { font-size:13px; opacity:.85; }
     .hidden { display:none !important; }
@@ -188,7 +195,7 @@
     .vision-duo { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:38px 0; }
     .vision-duo > div { aspect-ratio:3/4; min-height:0; }
     .vision-ext { min-height:0; aspect-ratio:1/1; max-width:620px; margin:38px auto; }
-    .about-photo.has-media { min-height:0; aspect-ratio:4/3; max-width:760px; }
+    .about-photo.has-media { min-height:0; aspect-ratio:3/4; max-width:560px; }
     /* Högre bildformat så att öron och päls syns */
     .pair .dog-photo, .colors .dog-photo, .dog-card .dog-photo { aspect-ratio:4/5; }
     /* Presentationsbilder: samma höjd, varje bild i sitt eget format, ingen beskärning */
@@ -290,7 +297,7 @@
             <a class="dog-card" href="#grace"><div class="dog-photo has-media"><img src="bilder/grace-portratt.webp" alt="Porträtt av Grace" width="910" height="1400" loading="lazy" decoding="async" style="object-position:50% 100%"></div><div class="dog-card-label">Grace <em>Liljeblommans The Power of Love</em></div></a>
             <a class="dog-card" href="#lilly"><div class="dog-photo has-media"><img src="bilder/lilly-portratt.webp" alt="Lilly, porträtt" width="1197" height="1314" loading="lazy" decoding="async" style="object-position:50% 50%"></div><div class="dog-card-label">Lilly <em>Forever Rizi Bizi Darling</em></div></a>
             <a class="dog-card" href="#ruby"><div class="dog-photo has-media"><img src="bilder/ruby-portratt.webp" alt="Porträtt av Ruby" width="1052" height="1400" loading="lazy" decoding="async" style="object-position:60% 45%"></div><div class="dog-card-label">Ruby <em>Silk N’Shine Red Velvet Dream</em></div></a>
-            <a class="dog-card" href="#dreamy"><div class="dog-photo"><span>Porträtt Dreamy</span></div><div class="dog-card-label">Vårt nya tillskott <em>Liljeblommans Dreamy</em></div></a>
+            <a class="dog-card" href="#dreamer"><div class="dog-photo"><span>Porträtt Dreamer</span></div><div class="dog-card-label">Vårt nya tillskott <em>Liljeblommans Dreamer</em></div></a>
           </div>
         </div>
         <div id="panel-hanar" role="tabpanel" aria-labelledby="tab-hanar" class="hidden">
@@ -376,7 +383,7 @@
     <section id="om-oss">
       <div class="section-heading"><h2>Kennel Silk N’ Shine</h2></div>
       <div class="wrap section">
-        <div class="media-placeholder about-photo has-media"><img src="bilder/omoss.webp" alt="Maria och Richard i fjällskogen" width="1050" height="1400" loading="lazy" decoding="async" style="object-position:50% 68%"></div>
+        <div class="media-placeholder about-photo has-media"><img src="bilder/omoss.webp" alt="Maria och Richard i fjällskogen" width="1050" height="1400" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
         <div class="content-narrow copy">
           <p>Tillsammans med min man Richard driver jag Kennel Silk N’ Shine i vackra Hälsingland, med närhet till både skog och hav.</p>
           <p>Vår uppfödning grundar sig i en stor kärlek till rasen och en passion för dess utveckling. Våra hundar lever tillsammans med oss i vårt hem och är en självklar och älskad del av familjen.</p>
@@ -398,7 +405,7 @@
             <p>Hälsingland, Sverige</p>
             <p><a href="mailto:Maria_lindell83@hotmail.com">Maria_lindell83@hotmail.com</a></p>
             <p><a href="tel:+46762828159">076-282 81 59</a></p>
-            <div class="socials"><a href="https://www.instagram.com/silknshinekennels/" target="_blank" rel="noopener" aria-label="Instagram (öppnas i ny flik)">Instagram</a><a href="https://www.facebook.com/silknshinekennels/" target="_blank" rel="noopener" aria-label="Facebook (öppnas i ny flik)">Facebook</a></div>
+            <div class="socials"><a href="https://www.instagram.com/silknshinekennels/" target="_blank" rel="noopener" aria-label="Instagram (öppnas i ny flik)" class="soc-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" class="dot"/></svg></a><a href="https://www.facebook.com/silknshinekennels/" target="_blank" rel="noopener" aria-label="Facebook (öppnas i ny flik)" class="soc-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 21v-7.5h2.6l.4-3H14V8.7c0-.9.3-1.5 1.6-1.5H17V4.5c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.2H8.3v3H11V21"/></svg></a></div>
             <p style="margin-top:28px;"><a class="text-link" href="#intresseanmalan">Intresseanmälan ↓</a></p>
           </div>
         </div>
@@ -440,7 +447,7 @@
     <span class="brand-rule"></span>
     <span class="brand-sub">Engelsk Cocker Spaniel</span>
     <p>Följ vår vardag, våra hundar och deras äventyr.</p>
-    <div class="footer-social"><a href="https://www.instagram.com/silknshinekennels/" target="_blank" rel="noopener" aria-label="Instagram (öppnas i ny flik)">Instagram</a><a href="https://www.facebook.com/silknshinekennels/" target="_blank" rel="noopener" aria-label="Facebook (öppnas i ny flik)">Facebook</a></div>
+    <div class="footer-social"><a href="https://www.instagram.com/silknshinekennels/" target="_blank" rel="noopener" aria-label="Instagram (öppnas i ny flik)" class="soc-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" class="dot"/></svg></a><a href="https://www.facebook.com/silknshinekennels/" target="_blank" rel="noopener" aria-label="Facebook (öppnas i ny flik)" class="soc-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 21v-7.5h2.6l.4-3H14V8.7c0-.9.3-1.5 1.6-1.5H17V4.5c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.2H8.3v3H11V21"/></svg></a></div>
     <div class="footer-line"></div>
     <p>Hälsingland · Sverige</p>
     <div class="copyright">© Kennel Silk N’ Shine</div>
